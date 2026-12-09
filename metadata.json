@@ -1,0 +1,6 @@
+{
+  "name": "BLANJUY",
+  "description": "Platform e-commerce modern Indonesia dengan storefront pelanggan dan dashboard admin terintegrasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
